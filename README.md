@@ -5,16 +5,17 @@ Este es el frontend de una aplicación web, construido como parte de una prueba 
 ### Características Principales
   * **Autenticación**: Los usuarios deben registrarse e iniciar sesión para acceder a la aplicación.
   * **Gestión de Órdenes**: Permite crear, visualizar y gestionar órdenes de envío.
-  * **Responsive Design**: Debido a la falta de tiempo por cuestiones laborales, no se implementó un diseño completamente responsivo o no al menos al 100%.
+  * **Diseño responsivo**: Se implementó una base responsiva, aunque aún se pueden optimizar ciertos aspectos para un 100% de adaptabilidad
   * **Tecnologías**: Desarrollado con **Next.js** y **Ant Design**.
 -----
+
 
 ### Requisitos del Proyecto
 
 Para ejecutar este proyecto en tu máquina, asegúrate de tener instaladas las siguientes herramientas:
 
   * **Node.js** (versión 18.x o superior)
-  * **npm** o **yarn**
+  * **npm**
   * **El backend de la API** debe estar corriendo y accesible.
 
 -----
