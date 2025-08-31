@@ -119,6 +119,8 @@ export default function RegisterPage() {
                             alt="Flecha izquierda"
                             width={24}
                             height={24}
+                            onClick={() => router.back()}
+                            style={{ cursor: "pointer" }}
                         />
                         <Title style={{
                             fontSize: '22px',

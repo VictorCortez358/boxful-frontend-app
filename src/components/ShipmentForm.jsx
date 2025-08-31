@@ -311,6 +311,7 @@ export default function ShipmentForm() {
 
     const [selectedDepartamento, setSelectedDepartamento] = useState("San Salvador");
     const [isMobile, setIsMobile] = useState(false);
+    const [loading, setLoading] = useState(false); 
 
     useEffect(() => {
         const handleResize = () => setIsMobile(window.innerWidth < 768);
@@ -319,12 +320,13 @@ export default function ShipmentForm() {
         return () => window.removeEventListener("resize", handleResize);
     }, []);
 
-    const onFinish = (values) => {
+    const onFinish = async (values) => {
+        setLoading(true); 
         const orderData = {
             ...values,
             phone: `${values.phonePrefix}${values.phone}`,
         };
-        setOrder(orderData);
+        await setOrder(orderData); 
         router.push("/shipment/finish");
     };
 
@@ -445,6 +447,8 @@ export default function ShipmentForm() {
                             size="middle"
                             htmlType="submit"
                             style={{ width: "100%" }}
+                            loading={loading} // <-- loading only in button
+                            disabled={loading}
                         >
                             Siguiente
                         </Button>
@@ -590,6 +594,8 @@ export default function ShipmentForm() {
                             icon={<ArrowRightOutlined />}
                             size="middle"
                             htmlType="submit"
+                            loading={loading} // <-- loading only in button
+                            disabled={loading}
                         >
                             Siguiente
                         </Button>
